@@ -14,7 +14,7 @@ Marketplace di plugin per Claude Code con le skill scritte da [Nicola (nico9889)
 Aggiungi il marketplace:
 
 ```
-/plugin marketplace add nico9889/claude-skills
+/plugin marketplace add nico9889/nico9889-claude-skills
 ```
 
 Installa i plugin che ti servono:
