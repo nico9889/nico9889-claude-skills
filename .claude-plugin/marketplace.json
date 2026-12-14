@@ -1,0 +1,84 @@
+{
+  "name": "nico9889-skills",
+  "owner": {
+    "name": "Nicola",
+    "url": "https://github.com/nico9889"
+  },
+  "metadata": {
+    "description": "Skill di Nicola (nico9889) per Claude Code e Claude.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "clean-italian-design",
+      "source": "./plugins/clean-italian-design",
+      "description": "Interfacce web, desktop e mobile curate: linea di design e pubblico fissati, niente simboli decorativi, testi italiani da interfaccia.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Nicola",
+        "url": "https://github.com/nico9889"
+      },
+      "license": "MIT",
+      "keywords": [
+        "design",
+        "ui",
+        "ux-writing",
+        "italiano"
+      ],
+      "category": "design"
+    },
+    {
+      "name": "conventional-commit",
+      "source": "./plugins/conventional-commit",
+      "description": "Write Conventional Commits 1.0.0 messages and create the git commit.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Nicola",
+        "url": "https://github.com/nico9889"
+      },
+      "license": "MIT",
+      "keywords": [
+        "git",
+        "commit",
+        "conventional-commits"
+      ],
+      "category": "development"
+    },
+    {
+      "name": "commit-versioning",
+      "source": "./plugins/commit-versioning",
+      "description": "Compute the version from Conventional Commits and git tags, and cut releases by tagging (scripts, Gradle/Android and GitHub Actions templates).",
+      "version": "1.0.0",
+      "author": {
+        "name": "Nicola",
+        "url": "https://github.com/nico9889"
+      },
+      "license": "MIT",
+      "keywords": [
+        "git",
+        "versioning",
+        "semver",
+        "release",
+        "gradle"
+      ],
+      "category": "development"
+    },
+    {
+      "name": "cvss-v4-scoring",
+      "source": "./plugins/cvss-v4-scoring",
+      "description": "Punteggi CVSS v4.0 deterministici (CVSS-B/BT/BE/BTE) da un vettore o da una descrizione, secondo la User Guide FIRST.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Nicola",
+        "url": "https://github.com/nico9889"
+      },
+      "license": "MIT",
+      "keywords": [
+        "security",
+        "cvss",
+        "vulnerability"
+      ],
+      "category": "security"
+    }
+  ]
+}

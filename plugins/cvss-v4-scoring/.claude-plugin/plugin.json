@@ -1,0 +1,17 @@
+{
+  "name": "cvss-v4-scoring",
+  "version": "1.0.0",
+  "description": "Punteggi CVSS v4.0 deterministici (CVSS-B/BT/BE/BTE) da un vettore o da una descrizione, secondo la User Guide FIRST.",
+  "author": {
+    "name": "Nicola",
+    "url": "https://github.com/nico9889"
+  },
+  "homepage": "https://github.com/nico9889/claude-skills/tree/main/plugins/cvss-v4-scoring",
+  "repository": "https://github.com/nico9889/claude-skills",
+  "license": "MIT",
+  "keywords": [
+    "security",
+    "cvss",
+    "vulnerability"
+  ]
+}

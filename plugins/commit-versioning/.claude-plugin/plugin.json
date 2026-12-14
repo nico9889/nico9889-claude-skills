@@ -1,0 +1,19 @@
+{
+  "name": "commit-versioning",
+  "version": "1.0.0",
+  "description": "Compute the version from Conventional Commits and git tags, and cut releases by tagging (scripts, Gradle/Android and GitHub Actions templates).",
+  "author": {
+    "name": "Nicola",
+    "url": "https://github.com/nico9889"
+  },
+  "homepage": "https://github.com/nico9889/claude-skills/tree/main/plugins/commit-versioning",
+  "repository": "https://github.com/nico9889/claude-skills",
+  "license": "MIT",
+  "keywords": [
+    "git",
+    "versioning",
+    "semver",
+    "release",
+    "gradle"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "clean-italian-design",
+  "version": "1.0.0",
+  "description": "Interfacce web, desktop e mobile curate: linea di design e pubblico fissati, niente simboli decorativi, testi italiani da interfaccia.",
+  "author": {
+    "name": "Nicola",
+    "url": "https://github.com/nico9889"
+  },
+  "homepage": "https://github.com/nico9889/claude-skills/tree/main/plugins/clean-italian-design",
+  "repository": "https://github.com/nico9889/claude-skills",
+  "license": "MIT",
+  "keywords": [
+    "design",
+    "ui",
+    "ux-writing",
+    "italiano"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "conventional-commit",
+  "version": "1.0.0",
+  "description": "Write Conventional Commits 1.0.0 messages and create the git commit.",
+  "author": {
+    "name": "Nicola",
+    "url": "https://github.com/nico9889"
+  },
+  "homepage": "https://github.com/nico9889/claude-skills/tree/main/plugins/conventional-commit",
+  "repository": "https://github.com/nico9889/claude-skills",
+  "license": "MIT",
+  "keywords": [
+    "git",
+    "commit",
+    "conventional-commits"
+  ]
+}
